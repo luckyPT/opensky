@@ -424,6 +424,8 @@ Press <kbd>Ctrl</kbd> + <kbd>Space</kbd> (<kbd>⌃</kbd> <kbd>Space</kbd> on a M
 
 ## Voice
 
+**Read replies aloud on Linux.** Under **Settings → Voice**, turn on **Read replies aloud** to hear completed AI answers, even when voice input is off. The switch starts off. [Install eSpeak NG](docs/linux.md#read-replies-aloud) first. Answers containing Chinese characters use Mandarin, others use English. The text stays visible. Close the answer, press Esc in the bar or choose Stop in the tray to stop playback. The microphone may remain open, but Opensky drops command and wake audio during playback to avoid hearing itself. [spoken-replies.js](app/spoken-replies.js) · [main.js](app/main.js)
+
 Voice works as soon as you install Opensky. A speech program called Whisper is inside the app and turns what you say into text on your computer. It’s free and works offline, and your AI only gets the text.
 
 On a Mac with Apple silicon, Opensky includes multilingual Whisper Small. Intel Macs, Windows and Linux use multilingual Base. For short requests from 0.8 to 5.12 seconds, Small processes a shorter window of silence around the complete recording. For English clips from 0.8 through 1 second, Small skips word timing to avoid long delays. Very short words such as “Stop” can need more context, so clips under 0.8 seconds keep the longer window and normal timing. On **Automatic**, the bundled server can use the same audio processing for the words and the language check. It starts fresh with each clip.
